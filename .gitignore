@@ -1,0 +1,26 @@
+# deps
+node_modules/
+.pnpm-store/
+
+# build
+dist/
+build/
+*.tsbuildinfo
+
+# env & secrets
+.env
+.env.*
+!.env.example
+
+# runtime data
+data/
+*.db
+*.sqlite
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
+
+# logs
+*.log
